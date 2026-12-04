@@ -1,0 +1,30 @@
+{
+  "name": "projeto_alunos",
+  "version": "1.0.0",
+  "description": "SGAC — Sistema de Gerenciamento de Alunos Cotistas",
+  "main": "apps/api/src/server.js",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "start": "node apps/api/src/server.js",
+    "dev": "node --watch apps/api/src/server.js",
+    "quickstart": "npm run build && node apps/api/src/scripts/quickstart.js",
+    "build": "npm --prefix apps/web run build",
+    "lint": "npm --prefix apps/web run lint",
+    "test": "node --test",
+    "client:dev": "npm --prefix apps/web run dev",
+    "create:admin": "node apps/api/src/scripts/create-admin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "csv-parse": "^7.0.2",
+    "express": "^4.22.2",
+    "express-session": "^1.17.5",
+    "multer": "^2.2.0",
+    "pg": "^8.13.1"
+  },
+  "overrides": {
+    "body-parser": "1.20.8"
+  }
+}
